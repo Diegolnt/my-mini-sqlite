@@ -13,4 +13,7 @@ typedef struct {
 #define ROW_MAX_PER_PAGE (PAGE_SIZE / ROW_SIZE)
 #define TABLE_MAX_ROWS (ROW_MAX_PER_PAGE * MAX_PAGES)
 
+void serialize_row(Row *row, void *dest);
+void deserealize_row(Row *row, void *src);
+
 #endif

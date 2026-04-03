@@ -5,8 +5,7 @@ CFLAGS = -Wall -g
 
 SRC_PATH = src/storage/
 TEST_PATH = test/
-SOURCES = $(SRC_PATH)page.c $(SRC_PATH)pager.c $(TEST_PATH)test.c
-
+SOURCES = $(SRC_PATH)page.c $(SRC_PATH)pager.c $(SRC_PATH)row.c $(TEST_PATH)test.c
 all: $(SOURCES)
 	$(CC) $(CFLAGS) $(SOURCES) -o test_file -I $(SRC_PATH)
 
